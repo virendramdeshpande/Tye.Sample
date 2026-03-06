@@ -1,0 +1,7 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/northwind-app/.vs/northwind-app.slnx/FileContentIndex
+/northwind-app/.vs/northwind-app.slnx/v18
+/northwind-app/.vs/ProjectEvaluation
