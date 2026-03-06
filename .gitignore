@@ -5,3 +5,15 @@
 /northwind-app/.vs/northwind-app.slnx/FileContentIndex
 /northwind-app/.vs/northwind-app.slnx/v18
 /northwind-app/.vs/ProjectEvaluation
+/northwind-app/.tye/process_store
+/northwind-app/customer-api/bin/Debug/net10.0/customer-api.dll
+/northwind-app/customer-api/bin/Debug/net10.0/customer-api.exe
+/northwind-app/customer-api/obj/Debug/net10.0/refint/customer-api.dll
+/northwind-app/customer-api/obj/Debug/net10.0/customer-api.AssemblyInfo.cs
+/northwind-app/customer-api/obj/Debug/net10.0/customer-api.AssemblyInfoInputs.cache
+/northwind-app/customer-api/obj/Debug/net10.0/customer-api.assets.cache
+/northwind-app/customer-api/obj/Debug/net10.0/customer-api.csproj.FileListAbsolute.txt
+/northwind-app/customer-api/obj/Debug/net10.0/customer-api.dll
+/northwind-app/customer-api/obj/Debug/net10.0/customer-api.pdb
+*.json
+/northwind-app/.vs/northwind-app.slnx/DesignTimeBuild/.dtbcache.v2
