@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="tye.yaml" />
+  </Folder>
+  <Project Path="customer-api/customer-api.csproj" />
+  <Project Path="northwind-app/northwind-app.csproj" />
+</Solution>

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ggNaRgdxJg0=",
+  "success": true,
+  "projectFilePath": "C:\\Repo\\Tye.Sample\\northwind-app\\northwind-app\\northwind-app.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\viren\\.nuget\\packages\\microsoft.tye.extensions.configuration\\0.10.0-alpha.21420.1\\microsoft.tye.extensions.configuration.0.10.0-alpha.21420.1.nupkg.sha512"
+  ],
+  "logs": []
+}

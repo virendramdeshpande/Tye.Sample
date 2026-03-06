@@ -1,0 +1,41 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "northwind-app/1.0.0": {
+        "dependencies": {
+          "Microsoft.Tye.Extensions.Configuration": "0.10.0-alpha.21420.1"
+        },
+        "runtime": {
+          "northwind-app.dll": {}
+        }
+      },
+      "Microsoft.Tye.Extensions.Configuration/0.10.0-alpha.21420.1": {
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.Tye.Extensions.Configuration.dll": {
+            "assemblyVersion": "0.10.0.0",
+            "fileVersion": "0.1000.21.42001"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "northwind-app/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Tye.Extensions.Configuration/0.10.0-alpha.21420.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4zrSGVPU2l8hHTYL3rnsB0ka/BcD4mFAuTwvtNN3kpYn0QnnNRaObkHSnh26p9u7Achxcy6Aea5tpqgkGRJL+w==",
+      "path": "microsoft.tye.extensions.configuration/0.10.0-alpha.21420.1",
+      "hashPath": "microsoft.tye.extensions.configuration.0.10.0-alpha.21420.1.nupkg.sha512"
+    }
+  }
+}

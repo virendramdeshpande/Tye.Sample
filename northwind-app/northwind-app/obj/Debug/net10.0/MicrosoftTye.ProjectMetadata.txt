@@ -1,0 +1,21 @@
+AssemblyInformationalVersion:
+InformationalVersion: 1.0.0
+Version: 1.0.0
+TargetFrameworks:
+RunCommand: C:\Repo\Tye.Sample\northwind-app\northwind-app\bin\Debug\net10.0\northwind-app.exe
+RunArguments:
+TargetPath: C:\Repo\Tye.Sample\northwind-app\northwind-app\bin\Debug\net10.0\northwind-app.dll
+PublishDir: bin\Debug\net10.0\publish\
+AssemblyName: northwind-app
+IntermediateOutputPath: obj\Debug\net10.0\
+TargetFramework: net10.0
+_ShortFrameworkIdentifier:
+_ShortFrameworkVersion:
+_TargetFrameworkVersionWithoutV: 10.0
+FrameworkReference: Microsoft.NETCore.App;Microsoft.AspNetCore.App
+ContainerBaseImage:
+ContainerBaseTag:
+MicrosoftNETPlatformLibrary:
+_AspNetCoreAppSharedFxIsEnabled:
+UsingMicrosoftNETSdkWeb: true
+AzureFunctionsVersion:
